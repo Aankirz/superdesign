@@ -1,0 +1,66 @@
+/* superdesign — supermemory.ai design tokens. Copy into :root. */
+/* Fonts: Space Grotesk (500), DM Sans (400/500), DM Mono (400) via Google Fonts. */
+
+:root {
+  /* Color — one blue does the work */
+  --bg:          #F5F9FF;   /* page: pale blue-white, never pure white */
+  --fg:          #0B1015;   /* near-black text */
+  --fg-muted:    #5b6573;   /* sub-copy gray */
+  --blue:        #0562EF;   /* the accent: CTAs, accent words, checks, fills */
+  --blue-2:      #0263EF;   /* gradient pair / hover */
+  --blue-tint:   #7CB7FF;   /* code keywords, light accents */
+  --blue-wash:   rgba(124, 183, 255, 0.08); /* hover/section tints */
+  --line:        rgba(11, 16, 21, 0.10);    /* hairlines, dashed dividers */
+
+  /* Dark surfaces */
+  --navy-from:   #001a4d;
+  --navy-to:     #0b3bd4;   /* feature cards & footer gradient */
+
+  /* 3D-art-only accents — never in UI chrome */
+  --iso-magenta: #E85DD8;
+  --iso-lime:    #D4F000;
+
+  /* Type */
+  --font-display: "Space Grotesk", sans-serif; /* weight 500, tight tracking */
+  --font-body:    "DM Sans", sans-serif;
+  --font-mono:    "DM Mono", monospace;        /* labels, captions, code */
+
+  /* Display sizes + the all-important negative tracking */
+  --h1: 72px;  --h1-track: -0.058em;
+  --h2: 44px;  --h2-track: -0.040em;
+  --h3: 38px;  --h3-track: -0.035em;
+
+  /* Mono label */
+  --label-size: 12px; --label-track: 0.12em; /* UPPERCASE */
+
+  --radius: 10px;
+}
+
+/* Building blocks */
+.sd-display { font-family: var(--font-display); font-weight: 500; line-height: 1.02; }
+.sd-h1 { font-size: clamp(40px, 8vw, var(--h1)); letter-spacing: var(--h1-track); }
+.sd-h2 { font-size: clamp(30px, 4.5vw, var(--h2)); letter-spacing: var(--h2-track); }
+.sd-accent { color: var(--blue); }                 /* the blue phrase + trailing period */
+.sd-label {
+  font-family: var(--font-mono); text-transform: uppercase;
+  font-size: var(--label-size); letter-spacing: var(--label-track); color: var(--fg-muted);
+}
+.sd-bullet::before { content: "▪"; color: var(--blue); margin-right: .6em; } /* never disc bullets */
+
+/* Section marker bar:  ) SECTION NAME            [n/9] */
+.sd-section-bar {
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--font-mono); text-transform: uppercase;
+  font-size: var(--label-size); letter-spacing: var(--label-track);
+  color: var(--fg-muted); border-bottom: 1px solid var(--line); padding: 10px 0;
+}
+
+.sd-card-blue {
+  background: linear-gradient(135deg, var(--navy-from), var(--navy-to));
+  color: #fff; border-radius: var(--radius);
+}
+.sd-cta {
+  background: var(--blue); color: #fff; border-radius: var(--radius);
+  font-family: var(--font-body); font-weight: 500;
+}
+.sd-cta-ghost { background: transparent; color: var(--blue); border: 1px solid var(--line); }
