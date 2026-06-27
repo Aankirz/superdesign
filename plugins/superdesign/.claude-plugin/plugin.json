@@ -1,0 +1,10 @@
+{
+  "name": "superdesign",
+  "description": "Design-canvas editorial aesthetic: Space Grotesk display type, one electric blue, mono section markers, isometric 3D art, and selection-handle/crop-mark motifs. Reference for colors, type, layout, components, and motion.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Aankirz",
+    "url": "https://github.com/Aankirz"
+  },
+  "keywords": ["design", "landing-page", "frontend", "css", "design-system", "space-grotesk", "editorial"]
+}
